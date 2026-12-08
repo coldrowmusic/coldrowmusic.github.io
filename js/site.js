@@ -1,5 +1,6 @@
 /* COLD ROW site v2 · Three Worlds. Own scroll engine (no libraries, no tracking, nothing fetched from
-   anyone else until the visitor asks). Reduce motion / Save-Data: no loops, no drift, but the page stays
+   anyone else until the visitor asks). Reduce motion: the muted hero loop still plays (it doesn't move the page);
+   no drift, no scrub. Save-Data: no loops until tapped. Either way the page stays
    rich: slow opacity crossfades between our stills, the sky still changes colour, sound still plays. */
 {
   const $ = (s, r = document) => r.querySelector(s);
@@ -47,16 +48,33 @@
     if (clockEl) clockEl.textContent = world === 'motel' ? motelTime(p) : CLOCK[world][p < 0.34 ? 0 : p < 0.8 ? 1 : 2];
   };
 
-  /* ---------- hero: layered art, slow crossfades, loops only when motion is allowed ---------- */
+  /* ---------- hero: layered art. The ambient loop is muted and stays put (no drift, no zoom), so it plays
+     in every mode, reduce motion included (Andrew, 8 Dec: he saw no motion at all). Only scroll-linked drift
+     respects reduce motion. If the browser blocks play (iPhone Low Power, Save-Data), a clear button offers it. */
   const panels = $$('[data-panel]');
+  const calmBtn = $('.calm');
+  const offer = () => {
+    if (!calmBtn) return;
+    calm = true;
+    calmBtn.hidden = false;
+    calmBtn.classList.add('nudge');
+    calmBtn.setAttribute('aria-pressed', 'true');
+    calmBtn.textContent = '▶ Play visuals';
+  };
   const wake = (p) => {
     $$('img[data-src]', p).forEach((im) => { im.srcset = im.dataset.srcset; im.src = im.dataset.src; im.removeAttribute('data-src'); });
     const v = $('video.loop', p);
     if (!v) return;
-    const src = tall() ? v.dataset.srcTall : v.dataset.srcWide;
-    if (!src || !loops()) return;
+    const framed = !tall() && !v.dataset.srcWide && !!v.dataset.frame;
+    const src = tall() ? v.dataset.srcTall : (v.dataset.srcWide || (framed ? v.dataset.srcTall : null));
+    v.classList.toggle('framed', framed);
+    if (!src) return;
+    if (calm) return;
+    if (saveData) { offer(); return; }
+    v.muted = true;
     if (!v.src) { v.src = src; v.addEventListener('playing', () => v.classList.add('on'), { once: true }); }
-    const pr = v.play(); if (pr) pr.catch(() => {});
+    const pr = v.play();
+    if (pr) pr.then(() => v.classList.add('on')).catch(() => offer());
   };
   const sleep = (p) => { const v = $('video.loop', p); if (v && v.src) { v.pause(); } };
   const active = () => panels.find((p) => p.dataset.panel === world);
@@ -64,7 +82,7 @@
     const p = active();
     if (!p || calm || document.hidden) return;
     const v = $('video.loop.on', p);
-    if (v && !v.paused) return;                       /* the loop is the motion; stills rest */
+    if (v && !v.paused && !v.classList.contains('framed')) return;   /* a full-bleed loop is the motion; stills rest */
     const shots = $$('.shot', p);
     if (shots.length < 2) return;
     const i = shots.findIndex((s) => s.classList.contains('on'));
@@ -99,10 +117,9 @@
   if (hero) {
     new IntersectionObserver(([en]) => { const p = active(); if (!p) return; en.isIntersecting ? wake(p) : sleep(p); }).observe(hero);
   }
-  const calmBtn = $('.calm');
   if (calmBtn) {
-    if (reduce) calmBtn.hidden = true;               /* nothing moves but the slow fades; keep it simple */
     calmBtn.addEventListener('click', () => {
+      calmBtn.classList.remove('nudge');
       calm = !calm;
       root.classList.toggle('calm', calm);
       calmBtn.setAttribute('aria-pressed', String(calm));

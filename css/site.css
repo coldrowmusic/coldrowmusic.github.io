@@ -50,6 +50,16 @@ html.lit .mark img{filter:drop-shadow(0 0 6px var(--acc)) drop-shadow(0 0 14px v
 
 /* buttons */
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.ico{flex:none;display:block}
+/* 'Listen on' panel: Andrew's pick, 8 Dec. Brand-colour icon + store name in every tile. */
+.lp{margin-top:18px;max-width:560px;background:rgba(0,0,0,.5);border:1px solid var(--line);border-radius:8px;padding:14px}
+.lp-h{font:600 13px/1 var(--face);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:2px 0 12px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 12px;border-radius:5px;background:rgba(255,255,255,.07);
+  color:var(--ink);text-decoration:none;font:600 15px/1.15 var(--face);transition:background .2s ease}
+.tile:hover,.tile:focus-visible{background:rgba(255,255,255,.16)}
+.tile .ico{width:22px;height:22px}
+@media(max-width:600px){.tiles{grid-template-columns:repeat(2,1fr)}.lp{padding:12px}.tile{font-size:14px;padding:0 10px}}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:4px;font:600 15px var(--face);text-decoration:none;cursor:pointer;
   border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);background:color-mix(in srgb,var(--bg) 40%,transparent);color:var(--ink)}
 .btn.main{background:var(--ink);color:#0b0d11;border-color:var(--ink)}
@@ -70,6 +80,7 @@ html.lit .mark img{filter:drop-shadow(0 0 6px var(--acc)) drop-shadow(0 0 14px v
 .art{translate:0 var(--drift,0)}
 .hero-copy{translate:0 var(--lift,0)}
 .art .shot,.art .loop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 2.4s ease}
+.art .loop{transition:opacity 1s ease}
 .art .shot.on,.art .loop.on{opacity:1}
 .shade{background:linear-gradient(0deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 55%,transparent) 32%,transparent 62%),
   linear-gradient(90deg,color-mix(in srgb,var(--bg) 70%,transparent),transparent 58%)}
@@ -80,7 +91,11 @@ html.lit[data-world=motel] .hero h1{animation:neon 1.6s steps(1) 1}
 @keyframes neon{0%{opacity:.35}8%{opacity:1}14%{opacity:.5}20%{opacity:1}100%{opacity:1}}
 .calm{position:absolute;right:max(5vw,16px);top:16px;z-index:3;min-height:36px;padding:0 14px;border-radius:4px;border:1px solid var(--line);
   background:color-mix(in srgb,var(--bg) 60%,transparent);color:var(--ink);font:600 13px var(--face);cursor:pointer}
-@media(min-width:901px){[data-panel=motel] .loop{object-position:72% 50%}}
+/* desktop: a portrait loop sits in a tall framed window over the full-size art (sharp, never upscaled) */
+.art .loop.framed{inset:auto;right:max(5vw,16px);top:50%;transform:translateY(-46%);height:min(70%,660px);width:auto;aspect-ratio:9/16;
+  border-radius:10px;box-shadow:0 40px 90px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.18);transition:opacity .8s ease}
+.calm.nudge{top:auto;bottom:clamp(40px,9vh,96px);min-height:52px;padding:0 22px;font-size:16px;background:var(--ink);color:#0b0d11;border-color:var(--ink)}
+@media(max-width:900px){.calm.nudge{bottom:auto;top:16px}}
 /* post world: the art is a poster, so the words sit beside it, not on it */
 @media(min-width:901px){
   html[data-world=post] .hero [data-panel=post] .art{left:auto;width:min(46%,calc(100svh - 150px));aspect-ratio:1;height:auto;top:50%;right:5vw;transform:translateY(-50%);
@@ -147,10 +162,10 @@ html.lit:not(.rm):not(.calm) .ring{animation:spin 18s linear infinite}
 .count{font:600 14px var(--face);letter-spacing:.1em;color:var(--soft);vertical-align:middle;margin-left:10px;text-transform:uppercase}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:clamp(16px,2.4vw,30px)}
 .rel{display:block;text-decoration:none;position:relative}
-.rel .no{position:absolute;left:10px;top:10px;z-index:1;background:var(--ink);color:#0b0d11;font:700 13px/1 var(--face);letter-spacing:.06em;padding:6px 8px;border-radius:3px}
+.rel .no{font:600 12px/1.2 var(--face);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin:12px 0 0}
 .rel img{border-radius:5px;box-shadow:0 0 0 1px var(--line);transition:transform .4s ease,box-shadow .4s ease}
 .rel:hover img,.rel:focus-visible img{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.5),0 0 0 2px var(--acc)}
-.rel h3{font:700 19px/1.2 var(--face);letter-spacing:0;text-transform:none;margin-top:12px}
+.rel h3{font:700 19px/1.2 var(--face);letter-spacing:0;text-transform:none;margin-top:3px}
 .rel p{font-size:14px;color:var(--soft);margin:3px 0 0}
 .rel p b{color:var(--ink);font-weight:600}
 .rel .wl{font-size:12px;text-transform:uppercase;letter-spacing:.1em}
@@ -185,11 +200,11 @@ html.lit:not(.rm):not(.calm) .ring{animation:spin 18s linear infinite}
 .playbar p{margin:0;flex:1;font-size:14px}
 .pb-note,.pb-time{color:var(--soft)}
 .pb-toggle{width:44px;height:44px;border-radius:50%;border:1px solid var(--ink);background:var(--ink);color:#0b0d11;font-weight:700;cursor:pointer;flex:none}
-.pb-full{font-weight:600;font-size:14px;white-space:nowrap}
+.pb-full{font-weight:600;font-size:14px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
 
 footer.foot{padding:44px 0 96px;border-top:1px solid var(--line);background:var(--bg)}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
-.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:4px;text-decoration:none;font-weight:600;font-size:14px}
+.links a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:4px;text-decoration:none;font-weight:600;font-size:14px}
 .links a:hover{border-color:var(--acc)}
 
 /* phones */
