@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-world="motel">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,88 +7,131 @@
 <meta name="description" content="COLD ROW: progressive, vocal and slow psytrance. Human-led, AI-assisted, one song at a time. New single Room 12 Smoke out now.">
 <meta property="og:title" content="COLD ROW · human-led trance, made with AI">
 <meta property="og:description" content="COLD ROW: progressive, vocal and slow psytrance. Human-led, AI-assisted, one song at a time. New single Room 12 Smoke out now.">
+<meta property="og:image" content="https://coldrowmusic.github.io/art/motel-0_1600.jpg">
 <meta name="theme-color" content="#07090d">
+<link rel="icon" href="img/ring_96.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Big+Shoulders+Display:wght@700;800&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"></div>
 <nav class="top"><div class="wrap">
-  <a class="mark" href="index.html">COLD ROW</a>
-  <ul><li><a href="index.html#releases">Releases</a></li><li><a href="index.html#story">Story</a></li><li><a href="press.html">Press</a></li><li class="keep"><a href="index.html#hear">Hear it first</a></li></ul>
+  <a class="mark" href="index.html"><img src="img/ring_96.png" alt="" width="34" height="34"><span>COLD ROW</span></a>
+  <p class="clock"><span data-clock></span></p>
+  <ul><li><a href="index.html#listen">Listen</a></li><li><a href="index.html#releases">Releases</a></li><li><a href="index.html#story">Story</a></li><li><a href="press.html">Press</a></li><li class="keep"><a href="index.html#hear">Check in</a></li></ul>
 </div></nav>
 
 <main id="main">
-<!-- Act 1: the needle drops. Scroll scrubs the Room 12 Smoke Canvas (own footage). -->
-<section class="act scrub" id="top" data-scrub style="--len:260vh">
-  <div class="stage">
-    <video muted playsinline preload="none" poster="media/hero-poster.jpg"
-      data-src-wide="media/hero-wide.mp4" data-src-tall="media/hero-tall.mp4" data-poster-tall="media/hero-poster-tall.jpg" aria-hidden="true"></video>
-    <div class="road" aria-hidden="true"></div>
-    <div class="shade"></div>
+<!-- HERO · arrival. Layered: sky (blurred art) / our art or its loop / shade / words. -->
+<section class="hero" id="top">
+  <div class="panel" data-panel="aisle">
+    <div class="layer sky-art" style="background-image:url(art/aisle-sky.jpg)" aria-hidden="true"></div>
+    <div class="layer art"><img class="shot on" data-src="art/aisle-0_1600.jpg" data-srcset="art/aisle-0_800.jpg 800w, art/aisle-0_1600.jpg 1600w" sizes="100vw" alt="Cold Start artwork: a turntable glowing in a cold data-centre aisle" style="object-position:50% 55%"><img class="shot" data-src="art/aisle-1_1600.jpg" data-srcset="art/aisle-1_800.jpg 800w, art/aisle-1_1600.jpg 1600w" sizes="100vw" alt="" style="object-position:50% 50%"><img class="shot" data-src="art/aisle-2_1600.jpg" data-srcset="art/aisle-2_800.jpg 800w, art/aisle-2_1600.jpg 1600w" sizes="100vw" alt="" style="object-position:60% 50%"></div>
+    <div class="layer shade" aria-hidden="true"></div>
     <div class="wrap hero-copy">
-      <p class="tag">New single · <b>Out now</b></p>
+      <p class="kicker"><span class="wno">01</span> The Aisle · <b>Debut album · Out now</b></p>
+      <h1>Cold Start</h1>
+      <p class="sub">COLD ROW is named after the cold aisle in a data centre, the place where the machines live. Cold Start is where it began: progressive and vocal trance with a story underneath every track.</p>
+      <div class="btns"><button type="button" class="btn main" data-play="media/audio/nowhere-left-to-fall.m4a" data-title="Nowhere Left to Fall" data-full="https://open.spotify.com/album/3aCJoYUsrQpGeALMjeJuGP">▶ Play Nowhere Left to Fall</button><a class="btn" href="https://open.spotify.com/album/5zFT6YCAtOx0zEJVwA0HvO">Spotify</a><a class="btn" href="https://music.apple.com/us/album/6821249984">Apple Music</a></div>
+    </div>
+  </div><div class="panel on" data-panel="motel">
+    <div class="layer sky-art" style="background-image:url(art/motel-sky.jpg)" aria-hidden="true"></div>
+    <div class="layer art"><img class="shot on" src="art/motel-0_1600.jpg" srcset="art/motel-0_800.jpg 800w, art/motel-0_1600.jpg 1600w" fetchpriority="high" sizes="100vw" alt="Slow Motel Psyerie artwork: the neon SLOW MOTEL sign over a desert motel at night" style="object-position:50% 45%"><img class="shot" data-src="art/motel-1_1600.jpg" data-srcset="art/motel-1_800.jpg 800w, art/motel-1_1600.jpg 1600w" sizes="100vw" alt="" style="object-position:50% 60%"><img class="shot" data-src="art/motel-2_1600.jpg" data-srcset="art/motel-2_800.jpg 800w, art/motel-2_1600.jpg 1600w" sizes="100vw" alt="" style="object-position:50% 60%"><video class="loop" muted loop playsinline preload="none" aria-hidden="true" data-src-wide="media/motel-wide.mp4" data-src-tall="media/hero-tall.mp4"></video></div>
+    <div class="layer shade" aria-hidden="true"></div>
+    <div class="wrap hero-copy">
+      <p class="kicker"><span class="wno">02</span> The Motel · <b>New single · Out now</b></p>
       <h1>Room 12 Smoke</h1>
-      <p class="sub">One night at a desert motel, from the last light to the first. Slow psytrance from the album Slow Motel Psyerie.</p>
-      <div class="btns"><a class="btn main" href="https://open.spotify.com/album/2P6UBbJyfV4eCoVXk98aS8">Spotify</a><a class="btn" href="https://music.apple.com/us/album/room-12-smoke-single/6835506550">Apple Music</a><a class="btn" href="https://www.youtube.com/watch?v=faqep0ISA7g">YouTube</a></div>
-      <p class="cue" aria-hidden="true">Scroll to drop the needle ↓</p>
+      <p class="sub">One night at a desert motel, from the last light to the first. Slow psytrance from the album Slow Motel Psyerie, out Fri 18 December.</p>
+      <div class="btns"><button type="button" class="btn main" data-play="media/audio/room-12-smoke.m4a" data-title="Room 12 Smoke" data-full="https://open.spotify.com/album/2P6UBbJyfV4eCoVXk98aS8">▶ Play Room 12 Smoke</button><a class="btn" href="https://open.spotify.com/album/2P6UBbJyfV4eCoVXk98aS8">Spotify</a><a class="btn" href="https://music.apple.com/us/album/room-12-smoke-single/6835506550">Apple Music</a><a class="btn" href="https://www.youtube.com/watch?v=faqep0ISA7g">YouTube</a></div>
+    </div>
+  </div><div class="panel" data-panel="post">
+    <div class="layer sky-art" style="background-image:url(art/post-sky.jpg)" aria-hidden="true"></div>
+    <div class="layer art"><img class="shot on" data-src="art/post-0_1600.jpg" data-srcset="art/post-0_800.jpg 800w, art/post-0_1600.jpg 1600w" sizes="100vw" alt="History Repeated artwork: eight franked stamps on navy paper" style="object-position:50% 40%"><img class="shot" data-src="art/post-1_1600.jpg" data-srcset="art/post-1_800.jpg 800w, art/post-1_1600.jpg 1600w" sizes="100vw" alt="" style="object-position:50% 40%"><video class="loop" muted loop playsinline preload="none" aria-hidden="true" data-src-tall="media/stamp.mp4"></video></div>
+    <div class="layer shade" aria-hidden="true"></div>
+    <div class="wrap hero-copy">
+      <p class="kicker"><span class="wno">03</span> The Post Office · <b>New album · Fri 29 Jan · pre-save now</b></p>
+      <h1>History Repeated</h1>
+      <p class="sub">Eight songs about power, and the people left paying for it. The single Impeach Him comes first, on Fri 15 January.</p>
+      <div class="btns"><a class="btn main" href="https://distrokid.com/hyperfollow/coldrow/history-repeated">Pre-save the album</a><a class="btn" href="https://distrokid.com/hyperfollow/coldrow/impeach-him">Pre-save Impeach Him</a></div>
     </div>
   </div>
+  <button type="button" class="calm" aria-pressed="false">Pause visuals</button>
 </section>
 
-<section class="band next-up"><div class="wrap two">
-  <div>
-    <h2>The full album lands Fri 18 December</h2>
-    <p>Slow Motel Psyerie, eight tracks, from the last light to the first. Pre-save it and it's in your library on the day.</p>
-    <div class="btns"><a class="btn main" href="https://distrokid.com/hyperfollow/coldrow/slow-motel-psyerie">Pre-save Slow Motel Psyerie</a><a class="btn" href="releases/slow-motel-psyerie.html">Tracklist</a></div>
-  </div>
-  <div class="players"><div class="player" data-embed="https://open.spotify.com/embed/album/2P6UBbJyfV4eCoVXk98aS8?theme=0" data-kind="spotify"><button type="button">▶ Play here (Spotify)</button></div><div class="player yt" data-embed="https://www.youtube-nocookie.com/embed/faqep0ISA7g?autoplay=1" data-kind="youtube"><button type="button">▶ Watch here (YouTube)</button></div></div>
+<!-- WORLDS · choice. Text labels, never colour alone. -->
+<section class="worlds" aria-label="Pick a world"><div class="wrap">
+  <p class="label">Three records, three worlds. Pick one:</p>
+  <div class="picker"><a class="world" href="?world=aisle" data-world-pick="aisle" aria-pressed="false"><img src="art/aisle-thumb.jpg" alt="" width="64" height="64" loading="lazy"><span><b>01 · The Aisle</b><small>Cold Start · Nov 2026</small></span><em class="here">Visit</em></a><a class="world" href="?world=motel" data-world-pick="motel" aria-pressed="true"><img src="art/motel-thumb.jpg" alt="" width="64" height="64" loading="lazy"><span><b>02 · The Motel</b><small>Slow Motel Psyerie · now</small></span><em class="here">You are here</em></a><a class="world" href="?world=post" data-world-pick="post" aria-pressed="false"><img src="art/post-thumb.jpg" alt="" width="64" height="64" loading="lazy"><span><b>03 · The Post Office</b><small>History Repeated · Jan 2027</small></span><em class="here">Visit</em></a></div>
 </div></section>
 
-<!-- Act 2: the story. Pinned; lines assemble and the night turns warmer as you read. -->
-<section class="act story" id="story" data-pin style="--len:200vh">
-  <div class="stage"><div class="wrap two">
-    <h2 class="assemble" data-lines><span class="ln">Every song starts on paper,</span><span class="ln">with something I&#x27;ve lived through</span><span class="ln">or can&#x27;t stop thinking about.</span></h2>
-    <div class="story-text">
-      <p>COLD ROW is named after the cold aisle in a data centre, the place where the machines live. Fitting, because I make my music with AI.</p>
-      <p>I talk it through, the lyrics come out of my answers, and Suno helps me build the sound around them. The voice is mine, through an AI voice model. You can still hear Northern Ireland in it, by way of Cape Town.</p>
-      <p>No flood, no slop. One song at a time, human-led, from the heart.</p>
-      <p class="honest"><b>How it's made, honestly.</b> Human-led, AI-assisted: my concept and final call · lyrics AI-written · music made with Suno · vocal is my own voice via an AI voice model.</p>
-    </div>
-  </div></div>
-</section>
+<!-- LISTEN · intimacy. The peak: press play, the bell rings once, the song plays here. -->
+<section class="band listen" id="listen"><div class="wrap">
+  <div class="listen-row two" data-only="aisle"><div><div class="cp"><img src="covers/cold-start_900.jpg" alt="Cold Start cover" width="900" height="900" loading="lazy"><button type="button" class="cp-play" data-play="media/audio/nowhere-left-to-fall.m4a" data-title="Nowhere Left to Fall" data-full="https://open.spotify.com/album/3aCJoYUsrQpGeALMjeJuGP">▶ Play</button></div><p class="small cp-note">Track 1, Nowhere Left to Fall. Press play: it plays right here.</p><div class="btns embeds"><button type="button" class="btn" data-embed="https://open.spotify.com/embed/album/5zFT6YCAtOx0zEJVwA0HvO?theme=0" data-kind="spotify">Open the Spotify player here</button></div><div class="embed-slot"></div></div><div><p class="kicker">CR-03 · Debut album, 8 tracks · <b>Out now</b></p><h2>Cold Start</h2><p>Progressive and vocal trance with something underneath every track: the people we follow, the promises we buy, the ones who hold everyone up and never get seen.</p><ol class="tracks"><li>Nowhere Left to Fall</li><li>Not Enough</li><li>Learned to Stay</li><li>Out of Tuesdays</li><li>Second Nature</li><li>Ring the Bell</li><li>We Dragged It In</li><li>Load-Bearing</li></ol><div class="btns"><a class="btn main" href="https://open.spotify.com/album/5zFT6YCAtOx0zEJVwA0HvO">Spotify</a><a class="btn" href="https://music.apple.com/us/album/6821249984">Apple Music</a></div><p class="small"><a href="releases/cold-start.html">The Cold Start page</a></p></div></div><div class="listen-row two" data-only="motel"><div><div class="cp"><img src="covers/room-12-smoke_900.jpg" alt="Room 12 Smoke cover" width="900" height="900" loading="lazy"><button type="button" class="cp-play" data-play="media/audio/room-12-smoke.m4a" data-title="Room 12 Smoke" data-full="https://open.spotify.com/album/2P6UBbJyfV4eCoVXk98aS8">▶ Play</button></div><p class="small cp-note">A 45-second preview. Press play: it plays right here.</p><div class="btns embeds"><button type="button" class="btn" data-embed="https://open.spotify.com/embed/album/2P6UBbJyfV4eCoVXk98aS8?theme=0" data-kind="spotify">Open the Spotify player here</button><button type="button" class="btn" data-embed="https://www.youtube-nocookie.com/embed/faqep0ISA7g?autoplay=1" data-kind="youtube">Watch the video here</button></div><div class="embed-slot"></div></div><div><p class="kicker">CR-05 · Single · <b>Out now</b></p><h2>Room 12 Smoke</h2><p>One night at a desert motel, from the last light to the first.</p><p>The first taste of the album Slow Motel Psyerie: slow psytrance for late at night. Instrumental, with wordless AI hooks.</p><div class="btns"><a class="btn main" href="https://open.spotify.com/album/2P6UBbJyfV4eCoVXk98aS8">Spotify</a><a class="btn" href="https://music.apple.com/us/album/room-12-smoke-single/6835506550">Apple Music</a><a class="btn" href="https://www.youtube.com/watch?v=faqep0ISA7g">YouTube</a></div><p class="small"><a href="releases/room-12-smoke.html">The Room 12 Smoke page</a></p></div></div><div class="listen-row two" data-only="post"><div><div class="cp"><img src="covers/history-repeated_900.jpg" alt="History Repeated cover" width="900" height="900" loading="lazy"><p class="cp-soon">Coming Fri 29 Jan · pre-save now</p></div></div><div><p class="kicker">CR-07 · Album, 8 tracks · <b>Coming Fri 29 Jan · pre-save now</b></p><h2>History Repeated</h2><p>Eight songs about power, and the people left paying for it.</p><p>The single Impeach Him comes first, on Fri 15 January.</p><ol class="tracks"><li>Impeach Him</li><li>Wrong Side</li><li>Not Gonna Happen</li><li>The Ballroom</li><li>Set in Stone</li><li>Super Intelligence</li><li>Somebody&#x27;s Son</li><li>The Tide Turned</li></ol><div class="btns"><a class="btn main" href="https://distrokid.com/hyperfollow/coldrow/history-repeated">Pre-save the album</a><a class="btn" href="https://distrokid.com/hyperfollow/coldrow/impeach-him">Pre-save Impeach Him</a></div><p class="small"><a href="releases/history-repeated.html">The History Repeated page</a></p></div></div>
+</div></section>
 
-<!-- Act 3: the releases, a sideways rail. Desktop: scroll pans it. Phone: swipe, or the arrows. -->
-<section class="act rail" id="releases" data-rail style="--len:220vh">
-  <div class="stage">
-    <div class="wrap rail-head"><h2>Releases</h2>
-      <div class="arrows"><button type="button" data-dir="-1" aria-label="Previous release">←</button><button type="button" data-dir="1" aria-label="Next release">→</button></div></div>
-    <div class="track" tabindex="0" aria-label="Releases, scroll sideways"><a class="rel" href="releases/room-12-smoke.html"><img src="covers/room-12-smoke_480.jpg" alt="Room 12 Smoke cover" width="480" height="480" loading="lazy"><h3>Room 12 Smoke</h3><p>Single · <b>Out now</b></p></a><a class="rel" href="releases/slow-motel-psyerie.html"><img src="covers/slow-motel-psyerie_480.jpg" alt="Slow Motel Psyerie cover" width="480" height="480" loading="lazy"><h3>Slow Motel Psyerie</h3><p>Album, 8 tracks · <b>Out Fri 18 Dec · pre-save now</b></p></a><a class="rel" href="releases/see-you-at-the-other-side.html"><img src="covers/see-you-at-the-other-side_480.jpg" alt="See You at the Other Side cover" width="480" height="480" loading="lazy"><h3>See You at the Other Side</h3><p>EP, 4 versions · <b>Out now</b></p></a><a class="rel" href="releases/cold-start.html"><img src="covers/cold-start_480.jpg" alt="Cold Start cover" width="480" height="480" loading="lazy"><h3>Cold Start</h3><p>Debut album, 8 tracks · <b>Out now</b></p></a><a class="rel" href="releases/nowhere-left-to-fall.html"><img src="covers/nowhere-left-to-fall_480.jpg" alt="Nowhere Left to Fall cover" width="480" height="480" loading="lazy"><h3>Nowhere Left to Fall</h3><p>Single · <b>Out now</b></p></a><a class="rel" href="releases/we-dragged-it-in.html"><img src="covers/we-dragged-it-in_480.jpg" alt="We Dragged It In (feat. Claudette) cover" width="480" height="480" loading="lazy"><h3>We Dragged It In (feat. Claudette)</h3><p>Single · <b>Out now</b></p></a><a class="rel" href="releases/history-repeated.html"><img src="covers/history-repeated_480.jpg" alt="History Repeated cover" width="480" height="480" loading="lazy"><h3>History Repeated</h3><p>Album, 8 tracks · <b>Coming Fri 29 Jan · pre-save now</b></p></a></div>
+<!-- STORY · warmth. -->
+<section class="band story" id="story"><div class="wrap two">
+  <div>
+    <img class="ring" src="img/ring_512.png" alt="The COLD ROW ring logo" width="512" height="512" loading="lazy">
+    <h2 class="assemble"><span class="ln">Every song starts on paper,</span><span class="ln">with something I&#x27;ve lived through</span><span class="ln">or can&#x27;t stop thinking about.</span></h2>
   </div>
-</section>
+  <div class="story-text">
+    <p>COLD ROW is named after the cold aisle in a data centre, the place where the machines live. Fitting, because I make my music with AI.</p>
+    <p>I talk it through, the lyrics come out of my answers, and Suno helps me build the sound around them. The voice is mine, through an AI voice model. You can still hear Northern Ireland in it, by way of Cape Town.</p>
+    <p class="big">No flood, no slop. One song at a time, human-led, from the heart.</p>
+    <p class="honest"><b>How it's made, honestly.</b> Human-led, AI-assisted: my concept and final call · lyrics AI-written · music made with Suno · vocal is my own voice via an AI voice model.</p>
+  </div>
+</div></section>
 
-<!-- Act 4: what's next. Scroll stamps the History Repeated date (own Canvas). -->
-<section class="act scrub small-scrub" data-scrub style="--len:180vh">
-  <div class="stage"><div class="wrap two">
-    <div>
-      <p class="tag">Next · <b>Coming Fri 29 Jan</b></p>
-      <h2>History Repeated</h2>
-      <p>Eight songs about power, and the people left paying for it. The single Impeach Him comes first, on Fri 15 January.</p>
-      <div class="btns"><a class="btn main" href="https://distrokid.com/hyperfollow/coldrow/history-repeated">Pre-save the album</a><a class="btn" href="https://distrokid.com/hyperfollow/coldrow/impeach-him">Pre-save Impeach Him</a></div>
-      <p class="small"><a href="releases/history-repeated.html">See the tracklist</a></p>
-    </div>
-    <div class="frame"><video muted playsinline preload="none" poster="media/stamp-poster.jpg"
-      data-src-wide="media/stamp.mp4" data-src-tall="media/stamp.mp4" aria-hidden="true"></video></div>
-  </div></div>
-</section>
+<!-- RELEASES · the archive. Numbered, all on show, no carousel. -->
+<section class="band releases" id="releases"><div class="wrap">
+  <h2>Releases <span class="count">CR-01 to CR-07</span></h2>
+  <div class="grid"><a class="rel" href="releases/history-repeated.html"><span class="no">CR-07</span><img src="covers/history-repeated_480.jpg" alt="History Repeated cover" width="480" height="480" loading="lazy"><h3>History Repeated</h3><p>Album, 8 tracks · <b>Coming Fri 29 Jan · pre-save now</b></p><p class="wl">The Post Office</p></a><a class="rel" href="releases/slow-motel-psyerie.html"><span class="no">CR-06</span><img src="covers/slow-motel-psyerie_480.jpg" alt="Slow Motel Psyerie cover" width="480" height="480" loading="lazy"><h3>Slow Motel Psyerie</h3><p>Album, 8 tracks · <b>Out Fri 18 Dec · pre-save now</b></p><p class="wl">The Motel</p></a><a class="rel" href="releases/room-12-smoke.html"><span class="no">CR-05</span><img src="covers/room-12-smoke_480.jpg" alt="Room 12 Smoke cover" width="480" height="480" loading="lazy"><h3>Room 12 Smoke</h3><p>Single · <b>Out now</b></p><p class="wl">The Motel</p></a><a class="rel" href="releases/see-you-at-the-other-side.html"><span class="no">CR-04</span><img src="covers/see-you-at-the-other-side_480.jpg" alt="See You at the Other Side cover" width="480" height="480" loading="lazy"><h3>See You at the Other Side</h3><p>EP, 4 versions · <b>Out now</b></p><p class="wl">The Motel</p></a><a class="rel" href="releases/cold-start.html"><span class="no">CR-03</span><img src="covers/cold-start_480.jpg" alt="Cold Start cover" width="480" height="480" loading="lazy"><h3>Cold Start</h3><p>Debut album, 8 tracks · <b>Out now</b></p><p class="wl">The Aisle</p></a><a class="rel" href="releases/nowhere-left-to-fall.html"><span class="no">CR-02</span><img src="covers/nowhere-left-to-fall_480.jpg" alt="Nowhere Left to Fall cover" width="480" height="480" loading="lazy"><h3>Nowhere Left to Fall</h3><p>Single · <b>Out now</b></p><p class="wl">The Aisle</p></a><a class="rel" href="releases/we-dragged-it-in.html"><span class="no">CR-01</span><img src="covers/we-dragged-it-in_480.jpg" alt="We Dragged It In (feat. Claudette) cover" width="480" height="480" loading="lazy"><h3>We Dragged It In (feat. Claudette)</h3><p>Single · <b>Out now</b></p><p class="wl">The Aisle</p></a></div>
+</div></section>
 
-<section class="band hear" id="hear"><div class="wrap">
-  <h2>Hear it first</h2>
+<!-- NEXT · anticipation. Scroll franks the date (own Canvas); without motion the stamp shows the date. -->
+<section class="band next" data-only="aisle motel" data-scrub><div class="wrap two">
+  <div>
+    <p class="kicker"><span class="wno">03</span> Next stop, The Post Office · <b>Coming Fri 29 Jan</b></p>
+    <h2>History Repeated</h2>
+    <p>Eight songs about power, and the people left paying for it. The single Impeach Him comes first, on Fri 15 January.</p>
+    <div class="btns"><a class="btn main" href="https://distrokid.com/hyperfollow/coldrow/history-repeated">Pre-save the album</a><a class="btn" href="https://distrokid.com/hyperfollow/coldrow/impeach-him">Pre-save Impeach Him</a></div>
+    <p class="small"><a href="releases/history-repeated.html">See the tracklist</a></p>
+  </div>
+  <div class="frame"><video muted playsinline preload="none" poster="media/stamp-poster.jpg"
+    data-src-wide="media/stamp.mp4" data-src-tall="media/stamp.mp4" aria-hidden="true"></video></div>
+</div></section>
+<section class="band next" data-only="post"><div class="wrap two">
+  <div>
+    <p class="kicker"><span class="wno">02</span> Still checked in, The Motel · <b>Out Fri 18 Dec · pre-save now</b></p>
+    <h2>Slow Motel Psyerie</h2>
+    <p>One night at a desert motel, from the last light to the first. Eight tracks of slow psytrance.</p>
+    <div class="btns"><a class="btn main" href="https://distrokid.com/hyperfollow/coldrow/slow-motel-psyerie">Pre-save</a></div>
+  </div>
+  <img class="cover" src="covers/slow-motel-psyerie_900.jpg" alt="Slow Motel Psyerie cover" width="900" height="900" loading="lazy">
+</div></section>
+
+<!-- CHECK IN · belonging. An email box right here (Kit runs the list; see Privacy). -->
+<section class="band hear" id="hear"><div class="wrap narrow">
+  <h2 data-only="motel">Ring the bell at reception and check in.</h2>
+  <h2 data-only="post">Get it first, first class.</h2>
+  <h2 data-only="aisle">Get it first.</h2>
   <p>New songs land in your inbox before anywhere else. A few emails a month, never spam.</p>
-  <a class="btn main" href="https://cold-rowcold-row.kit.com/db5dba26a9">Hear it first ✉</a>
+  <form class="signup" action="https://app.kit.com/forms/10273054/subscriptions" method="post">
+    <label for="em">Your email</label>
+    <div class="row"><input id="em" name="email_address" type="email" autocomplete="email" required placeholder="you@example.com">
+    <button type="submit" class="btn main">Check in</button></div>
+    <p class="small">Leave any time. <a href="privacy.html">Privacy</a> · <a href="https://cold-rowcold-row.kit.com/db5dba26a9">Or sign up on Kit's page</a></p>
+  </form>
 </div></section>
 </main>
+<div class="playbar" hidden><div class="wrap">
+  <button type="button" class="pb-toggle" aria-label="Pause">❚❚</button>
+  <p><b class="pb-title"></b> <span class="pb-note">45-second preview</span> <span class="pb-time"></span></p>
+  <a class="pb-full" href="https://open.spotify.com/artist/6Rg75l7zpZ3v0mlPN0rxTb">Full song on Spotify</a>
+</div></div>
 <footer class="foot"><div class="wrap">
   <div class="links"><a href="https://open.spotify.com/artist/6Rg75l7zpZ3v0mlPN0rxTb">Spotify</a><a href="https://music.apple.com/us/artist/cold-row/6817306099">Apple Music</a><a href="https://www.youtube.com/@ColdRowMusic">YouTube</a><a href="https://www.tiktok.com/@coldrowmusic">TikTok</a><a href="https://www.instagram.com/coldrow_music">Instagram</a><a href="https://linktr.ee/Cold_row">Linktree</a></div>
   <p class="honest small"><b>How it's made, honestly.</b> Human-led, AI-assisted: my concept and final call · lyrics AI-written · music made with Suno · vocal is my own voice via an AI voice model.</p>
