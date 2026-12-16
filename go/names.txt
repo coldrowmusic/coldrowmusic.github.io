@@ -19,7 +19,7 @@ go/instagram/ -> https://www.instagram.com/coldrowmusic
 go/instagram-note/ -> https://www.instagram.com/coldrowmusic
 go/instagram-press/ -> https://www.instagram.com/coldrowmusic
 go/kit-signup/ -> https://cold-rowcold-row.kit.com/db5dba26a9
-go/linktree/ -> https://linktr.ee/coldrowmusic
+go/linktree/ -> https://linktr.ee/Cold_row
 go/presave-history-repeated/ -> https://distrokid.com/hyperfollow/coldrow/history-repeated
 go/presave-impeach-him/ -> https://distrokid.com/hyperfollow/coldrow/impeach-him
 go/presave-slow-motel-psyerie/ -> https://distrokid.com/hyperfollow/coldrow/slow-motel-psyerie
