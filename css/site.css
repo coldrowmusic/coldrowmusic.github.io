@@ -226,6 +226,13 @@ footer.foot{padding:44px 0 96px;border-top:1px solid var(--line);background:var(
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
 .links a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:4px;text-decoration:none;font-weight:600;font-size:14px}
 .links a:hover{border-color:var(--acc)}
+/* footer: every official profile, one-colour logo + name, wraps on phones */
+.direct{margin:0 0 22px}.direct p{margin:0 0 8px}
+.direct ul{display:flex;flex-wrap:wrap;gap:4px 6px;margin:0;padding:0;list-style:none}
+.direct a{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 10px 0 0;color:var(--soft);font-size:14px;text-decoration:none}
+.direct a span{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.direct a:hover,.direct a:focus-visible{color:var(--ink)}
+.direct svg{flex:none}
 
 /* phones */
 @media(max-width:900px){
