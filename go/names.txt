@@ -8,6 +8,7 @@ go/apple-cold-start/ -> https://music.apple.com/us/album/cold-start/6821249984
 go/apple-nowhere-left-to-fall/ -> https://music.apple.com/us/album/nowhere-left-to-fall-single/6819709993
 go/apple-room-12-smoke/ -> https://music.apple.com/us/album/room-12-smoke-single/6835506550
 go/apple-see-you-at-the-other-side/ -> https://music.apple.com/us/album/see-you-at-the-other-side/6824294145
+go/apple-slow-motel-psyerie/ -> https://music.apple.com/us/album/slow-motel-psyerie/6823730065
 go/apple-we-dragged-it-in/ -> https://music.apple.com/us/album/we-dragged-it-in-single/6817374143
 go/deezer/ -> https://www.deezer.com/artist/419140372
 go/deezer-cold-start/ -> https://www.deezer.com/album/1117752282
@@ -22,7 +23,6 @@ go/kit-signup/ -> https://cold-rowcold-row.kit.com/db5dba26a9
 go/linktree/ -> https://linktr.ee/Cold_row
 go/presave-history-repeated/ -> https://distrokid.com/hyperfollow/coldrow/history-repeated
 go/presave-impeach-him/ -> https://distrokid.com/hyperfollow/coldrow/impeach-him
-go/presave-slow-motel-psyerie/ -> https://distrokid.com/hyperfollow/coldrow/slow-motel-psyerie
 go/soundcloud/ -> https://soundcloud.com/coldrowmusic
 go/soundcloud-cold-start/ -> https://soundcloud.com/coldrowmusic/sets/cold-start
 go/soundcloud-nowhere-left-to-fall/ -> https://soundcloud.com/coldrowmusic/nowhere-left-to-fall-1
@@ -33,7 +33,9 @@ go/spotify-cold-start/ -> https://open.spotify.com/album/5zFT6YCAtOx0zEJVwA0HvO
 go/spotify-nowhere-left-to-fall/ -> https://open.spotify.com/album/3aCJoYUsrQpGeALMjeJuGP
 go/spotify-room-12-smoke/ -> https://open.spotify.com/album/2P6UBbJyfV4eCoVXk98aS8
 go/spotify-see-you-at-the-other-side/ -> https://open.spotify.com/album/1MeUt97fA7RGaZnqiNJ8Z1
+go/spotify-slow-motel-psyerie/ -> https://open.spotify.com/album/5pvJKxerij2GujQf6ltaT4
 go/spotify-we-dragged-it-in/ -> https://open.spotify.com/track/7JSUQ3lBHBN6TWEFIpZNAf
+go/stores-slow-motel-psyerie/ -> https://distrokid.com/hyperfollow/coldrow/slow-motel-psyerie
 go/tiktok/ -> https://www.tiktok.com/@coldrowmusic
 go/youtube/ -> https://www.youtube.com/@ColdRowMusic
 go/youtube-cold-start/ -> https://www.youtube.com/playlist?list=OLAK5uy_lQEELYILHwz-fLDWjYFDbC5GzCg4OJUos
