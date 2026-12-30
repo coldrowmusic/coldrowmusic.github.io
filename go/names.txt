@@ -30,6 +30,7 @@ go/soundcloud-room-12-smoke/ -> https://soundcloud.com/coldrowmusic/room-12-smok
 go/soundcloud-we-dragged-it-in/ -> https://soundcloud.com/coldrowmusic/we-dragged-it-in-featuring-claudette-7
 go/spotify/ -> https://open.spotify.com/artist/6Rg75l7zpZ3v0mlPN0rxTb
 go/spotify-cold-start/ -> https://open.spotify.com/album/5zFT6YCAtOx0zEJVwA0HvO
+go/spotify-not-enough/ -> https://open.spotify.com/track/3f1ZDDpTEKPv1eMjfFrwUe
 go/spotify-nowhere-left-to-fall/ -> https://open.spotify.com/album/3aCJoYUsrQpGeALMjeJuGP
 go/spotify-room-12-smoke/ -> https://open.spotify.com/album/2P6UBbJyfV4eCoVXk98aS8
 go/spotify-see-you-at-the-other-side/ -> https://open.spotify.com/album/1MeUt97fA7RGaZnqiNJ8Z1
