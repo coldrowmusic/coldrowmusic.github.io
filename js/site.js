@@ -49,7 +49,7 @@
   };
 
   /* ---------- hero: layered art. The ambient loop is muted and stays put (no drift, no zoom), so it plays
-     in every mode, reduce motion included (Andrew, 8 Dec: he saw no motion at all). Only scroll-linked drift
+     in every mode, reduce motion included (8 Dec). Only scroll-linked drift
      respects reduce motion. If the browser blocks play (iPhone Low Power, Save-Data), a clear button offers it. */
   const panels = $$('[data-panel]');
   const calmBtn = $('.calm');

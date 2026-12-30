@@ -1,6 +1,6 @@
-/* COLD ROW site v2 · Three Worlds (Andrew's go, 7 Dec 2026). Design notes: top of build_site.py.
+/* COLD ROW site v2 · Three Worlds (7 Dec 2026).
    The whole page wears the current record's world: html[data-world=aisle|motel|post].
-   Status is always a word, never colour alone (Andrew is colourblind). */
+   Status is always a word, never colour alone (easier for everyone to read). */
 :root{color-scheme:dark;--s1:#3b1d3f;--s2:#d9774a;--bg:#0b0a14;--ink:#F5F2EB;--soft:#c3c6d0;--acc:#ff7ab8;--acc2:#f2a65a;
   --line:rgba(245,242,235,.16);--card:rgba(10,10,20,.62);--disp:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--track:.02em;--case:uppercase;
   --face:Archivo,system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -56,7 +56,7 @@ html.lit .mark img{filter:drop-shadow(0 0 6px var(--acc)) drop-shadow(0 0 14px v
 /* buttons */
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .ico{flex:none;display:block}
-/* 'Listen on' panel: Andrew's pick, 8 Dec. Brand-colour icon + store name in every tile. */
+/* 'Listen on' panel: brand-colour icon + store name in every tile. */
 .lp{margin-top:18px;max-width:560px;background:rgba(0,0,0,.5);border:1px solid var(--line);border-radius:8px;padding:14px}
 .lp-h{font:600 13px/1 var(--face);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:2px 0 12px}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
