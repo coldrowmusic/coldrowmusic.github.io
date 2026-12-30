@@ -26,6 +26,7 @@ go/presave-history-repeated/ -> https://distrokid.com/hyperfollow/coldrow/histor
 go/presave-impeach-him/ -> https://distrokid.com/hyperfollow/coldrow/impeach-him
 go/soundcloud/ -> https://soundcloud.com/coldrowmusic
 go/soundcloud-cold-start/ -> https://soundcloud.com/coldrowmusic/sets/cold-start
+go/soundcloud-history-repeated/ -> https://soundcloud.com/coldrowmusic/sets/history-repeated
 go/soundcloud-nowhere-left-to-fall/ -> https://soundcloud.com/coldrowmusic/nowhere-left-to-fall-1
 go/soundcloud-room-12-smoke/ -> https://soundcloud.com/coldrowmusic/room-12-smoke-2
 go/soundcloud-slow-motel-psyerie/ -> https://soundcloud.com/coldrowmusic/sets/slow-motel-psyerie
