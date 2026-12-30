@@ -15,6 +15,7 @@ go/deezer-cold-start/ -> https://www.deezer.com/album/1117752282
 go/deezer-nowhere-left-to-fall/ -> https://www.deezer.com/album/1114278432
 go/deezer-room-12-smoke/ -> https://www.deezer.com/album/1148313321
 go/deezer-see-you-at-the-other-side/ -> https://www.deezer.com/album/1124797432
+go/deezer-slow-motel-psyerie/ -> https://www.deezer.com/album/1123511302
 go/deezer-we-dragged-it-in/ -> https://www.deezer.com/album/1109390042
 go/instagram/ -> https://www.instagram.com/coldrowmusic
 go/instagram-note/ -> https://www.instagram.com/coldrowmusic
@@ -27,6 +28,7 @@ go/soundcloud/ -> https://soundcloud.com/coldrowmusic
 go/soundcloud-cold-start/ -> https://soundcloud.com/coldrowmusic/sets/cold-start
 go/soundcloud-nowhere-left-to-fall/ -> https://soundcloud.com/coldrowmusic/nowhere-left-to-fall-1
 go/soundcloud-room-12-smoke/ -> https://soundcloud.com/coldrowmusic/room-12-smoke-2
+go/soundcloud-slow-motel-psyerie/ -> https://soundcloud.com/coldrowmusic/sets/slow-motel-psyerie
 go/soundcloud-we-dragged-it-in/ -> https://soundcloud.com/coldrowmusic/we-dragged-it-in-featuring-claudette-7
 go/spotify/ -> https://open.spotify.com/artist/6Rg75l7zpZ3v0mlPN0rxTb
 go/spotify-cold-start/ -> https://open.spotify.com/album/5zFT6YCAtOx0zEJVwA0HvO
