@@ -60,6 +60,7 @@ html.lit .mark img{filter:drop-shadow(0 0 6px var(--acc)) drop-shadow(0 0 14px v
 .lp{margin-top:18px;max-width:560px;background:rgba(0,0,0,.5);border:1px solid var(--line);border-radius:8px;padding:14px}
 .lp-h{font:600 13px/1 var(--face);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:2px 0 12px}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.lp-save{font-size:15px;line-height:1.45;color:var(--soft);margin:12px 2px 2px}
 .tile{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 12px;border-radius:5px;background:rgba(255,255,255,.07);
   color:var(--ink);text-decoration:none;font:600 15px/1.15 var(--face);transition:background .2s ease}
 .tile:hover,.tile:focus-visible{background:rgba(255,255,255,.16)}
